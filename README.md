@@ -16,7 +16,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./assets/card-breaking-light.svg"/>
-  <img src="./assets/card-breaking.svg" width="800" alt="Breaking projects: Building a KYC anti-spoofing dashboard with custom visual identity. Shipping ARCO — cybersecurity hackathon platform, landing page, and backend."/>
+  <img src="./assets/card-breaking.svg" width="800" alt="Breaking projects: Building a multi-model AI year-in-review for a desktop companion. Developing neural networks for a Kaggle coursework project."/>
 </picture>
 
 <picture>
