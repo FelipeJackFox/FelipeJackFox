@@ -16,7 +16,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./assets/card-breaking-light.svg"/>
-  <img src="./assets/card-breaking.svg" width="800" alt="Breaking projects: Building a multi-model AI year-in-review for a desktop companion. Developing neural networks for a Kaggle coursework project."/>
+  <img src="./assets/card-breaking.svg" width="800" alt="Breaking projects: Drafting a chess rating research manuscript in LaTeX with ACM formatting. Building a KYC anti-spoofing dashboard for ITESM's Engineering Expo."/>
 </picture>
 
 <picture>
