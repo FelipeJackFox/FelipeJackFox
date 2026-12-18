@@ -16,7 +16,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./assets/card-breaking-light.svg"/>
-  <img src="./assets/card-breaking.svg" width="800" alt="Breaking projects: Building a desktop AI companion — live remote Mac streaming and mobile control. Refining a chess rating research manuscript in LaTeX with ACM formatting."/>
+  <img src="./assets/card-breaking.svg" width="800" alt="Breaking projects: Upgrading a desktop AI companion — direct agent bridge, recovery, and Vite fixes. Refining a chess rating research manuscript in LaTeX with ACM formatting."/>
 </picture>
 
 <picture>
