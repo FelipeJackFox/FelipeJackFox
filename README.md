@@ -16,7 +16,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./assets/card-breaking-light.svg"/>
-  <img src="./assets/card-breaking.svg" width="800" alt="Breaking projects: Upgrading a desktop AI companion — direct agent bridge, recovery, and Vite fixes. Refining a chess rating research manuscript in LaTeX with ACM formatting."/>
+  <img src="./assets/card-breaking.svg" width="800" alt="Breaking projects: Advancing chess rating analysis — ELO algorithm and research manuscript. Upgrading a desktop AI companion — persistence layers and interface polish."/>
 </picture>
 
 <picture>
