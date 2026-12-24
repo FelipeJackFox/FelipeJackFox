@@ -16,7 +16,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./assets/card-breaking-light.svg"/>
-  <img src="./assets/card-breaking.svg" width="800" alt="Breaking projects: Advancing chess rating analysis — ELO algorithm and research manuscript. Upgrading a desktop AI companion — persistence layers and interface polish."/>
+  <img src="./assets/card-breaking.svg" width="800" alt="Breaking projects: Building an interactive companion with wearable support and UI polish. Advancing chess rating analysis — ELO algorithm and research."/>
 </picture>
 
 <picture>
