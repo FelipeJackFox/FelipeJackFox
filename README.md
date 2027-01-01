@@ -16,7 +16,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: light)" srcset="./assets/card-breaking-light.svg"/>
-  <img src="./assets/card-breaking.svg" width="800" alt="Breaking projects: Redesigning pet character head system with wearable support. Building collaborative whiteboard application framework."/>
+  <img src="./assets/card-breaking.svg" width="800" alt="Breaking projects: Training multi-platform AI companion with voice and platform widgets. Building collaborative whiteboard framework for real-time sessions."/>
 </picture>
 
 <picture>
